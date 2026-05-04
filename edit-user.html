@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Edit User - Admin</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <div class="admin-container">
+    <h2>Edit User</h2>
+
+    <form id="editUserForm" class="edit-horizontal">
+
+    <div class="form-row">
+        <label>Name</label>
+        <input type="text" id="edit_name" placeholder="Enter Name" required>
+    </div>
+
+    <div class="form-row">
+        <label>Email</label>
+        <input type="email" id="edit_email" placeholder="Enter Email" required>
+    </div>
+
+    <div class="form-row">
+        <label>Role</label>
+        <input type="text" id="edit_role" placeholder="Enter Role (Ex: Student / Staff)" required>
+    </div>
+
+    <div class="form-row">
+        <label>Password</label>
+        <input type="password" id="edit_password" placeholder="Leave empty to keep same">
+    </div>
+
+    <button type="submit" class="btn update-btn">Update</button>
+</form>
+
+
+    <a href="users.html" class="back-btn">⬅ Back</a>
+</div>
+
+
+  <script src="admin.js"></script>
+</body>
+</html>

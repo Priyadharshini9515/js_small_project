@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Add User - Admin</title>
+  <link rel="stylesheet" href="/FixedProject/assets/css/style.css">
+</head>
+<body>
+ <div class="admin-container card-box">
+
+    <h2 style="text-align:center;">Add New User</h2>
+    <p style="text-align:center; color:#666; margin-top:-5px;">Create a new user account</p>
+
+ <form id="addUserForm" class="horizontal-form">
+    <input type="text" id="name" placeholder="Enter Name" required>
+    <input type="email" id="email" placeholder="Enter Email" required>
+    <input type="text" id="role" placeholder="Enter Role (Ex: Student / Staff)" required>
+    <input type="password" id="password" placeholder="Password" required>
+
+    <button type="submit" class="add-btn">Add User</button>
+</form>
+
+
+
+    <a href="admin-dashboard.html" class="back-btn style-back">⬅ Back</a>
+</div>
+
+
+  <script src="admin.js"></script>
+</body>
+</html>

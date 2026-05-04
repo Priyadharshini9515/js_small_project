@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Admin Dashboard</h2>
+    <p>Welcome Admin!</p>
+
+    <button onclick="window.location.href='users.html'" class="admin-btn">View All Users</button>
+    <button onclick="window.location.href='add-user.html'" class="user-btn">Add New User</button>
+    <br><br>
+
+    <button class="login-btn" onclick="logoutAdmin()">Logout</button>
+  </div>
+
+  <script>
+    function logoutAdmin(){
+      localStorage.removeItem('role');
+      window.location.href = "../index.html";
+    }
+  </script>
+</body>
+</html>

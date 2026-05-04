@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Select Login Type</h2>
+
+    <div class="switch">
+      <button class="admin-btn" onclick="showAdmin()">Admin</button>
+      <button class="user-btn" onclick="showUser()">User</button>
+    </div>
+
+    <!-- ADMIN LOGIN FORM -->
+    <div id="adminForm" class="form" aria-hidden="true">
+      <h2 style="color: brown;">Admin Login</h2>
+      <input type="text" id="adminEmail" placeholder="Admin Email">
+      <input type="password" id="adminPass" placeholder="Password">
+      <button class="login-btn" onclick="adminLogin()">Login as Admin</button>
+    </div>
+
+    <!-- USER LOGIN FORM -->
+    <div id="userForm" class="form" aria-hidden="true">
+      <h2 style="color: #8230a2;">User Login</h2>
+      <input type="text" id="userEmail" placeholder="User Email">
+      <input type="password" id="userPass" placeholder="Password">
+      <button class="login-btn" onclick="userLogin()">Login as User</button>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
